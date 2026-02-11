@@ -41,7 +41,7 @@ docker compose up
 
 Then open:
 - Frontend: http://localhost:5173
-- Backend health: http://localhost:5000/api/health
+- Backend health: http://localhost:5001/api/health
 
 ## Key API endpoints
 - `POST /api/auth/signup`
